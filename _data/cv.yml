@@ -4,7 +4,7 @@
     - name: Full Name
       value: Basanta Khakurel
     - name: Position
-      value: Ph.D. Candidate (thesis submitted)
+      value: Doctoral Researcher (Ph.D. defended summa cum laude; conferral pending)
     - name: Email
       value: basantakhakurel@gmail.com
     - name: Phone
@@ -25,6 +25,7 @@
       description:
         - "Supervisor: Prof. Dr. Sebastian Höhna"
         - "Thesis: Toward More Realistic Models of Morphological Evolution in Bayesian Phylogenetics"
+        - "Defended November 2026, summa cum laude (degree conferral pending)"
     - title: "Master of Science in Biology"
       institution: Southeastern Louisiana University, Hammond, LA, US
       year: 2021 - 2023
@@ -43,7 +44,7 @@
 - title: Research Experience
   type: time_table
   contents:
-    - title: Research Assistant; Ph.D. Candidate
+    - title: Research Assistant; Doctoral Researcher
       institution: Höhna Lab, Dept. of Earth and Environmental Sciences, LMU München
       year: 2023 - 2026
       description:

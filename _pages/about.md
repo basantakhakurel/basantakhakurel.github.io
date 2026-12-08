@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Ph.D. Candidate (thesis submitted) at <a href='https://www.lmu.de'>LMU Munich</a>.
+subtitle: Doctoral Researcher at <a href='https://www.lmu.de'>LMU Munich</a> · Ph.D. defended <em>summa cum laude</em>.
 
 profile:
   align: left
@@ -30,11 +30,11 @@ latest_posts:
 Hello, and welcome!
 
 My name is Basanta Khakurel, and I am a computational and evolutionary biologist from Kathmandu, Nepal.
-I am a Ph.D. candidate at Ludwig-Maximilians-Universität München (LMU Munich), where I carried out my doctoral research in the lab of [Prof. Dr. Sebastian Höhna](https://hoehnalab.github.io/).
+I recently defended my Ph.D. at Ludwig-Maximilians-Universität München (LMU Munich), where I carried out my doctoral research in the lab of [Prof. Dr. Sebastian Höhna](https://hoehnalab.github.io/).
 My dissertation, _Toward More Realistic Models of Morphological Evolution in Bayesian Phylogenetics_, develops statistical models for phylogenetic inference from morphological data, including models that let characters change their rate of evolution over time (heterotachy).
 More broadly, I am interested in Bayesian statistics and evolutionary modeling, and in building more realistic and powerful methods for understanding the evolutionary history of life.
 
-I have submitted my dissertation and will defend it in November 2026.
+I defended my dissertation in November 2026 and passed _summa cum laude_; the degree will be formally conferred once the doctoral certificate is issued.
 I am currently **seeking postdoctoral positions**. If your work overlaps with mine, I'd be glad to hear from you.
 
 My path in phylogenetics began at Southeastern Louisiana University, where I earned both my B.S. (with minors in Chemistry and Political Science) and my M.S. in Biology under the mentorship of [Dr. April Wright](https://wright-lab.com/).
